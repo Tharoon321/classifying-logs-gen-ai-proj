@@ -1,0 +1,7 @@
+fastapi==0.136.1
+python-dotenv==1.2.2
+groq==1.2.0
+sentence-transformers==5.5.0
+joblib==1.5.3
+pandas==3.0.3
+scikit-learn==1.8.0

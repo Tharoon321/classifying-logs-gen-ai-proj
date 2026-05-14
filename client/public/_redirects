@@ -1,0 +1,2 @@
+/classify/*  https://your-backend.onrender.com/classify/:splat  200
+/download/*  https://your-backend.onrender.com/download/:splat  200

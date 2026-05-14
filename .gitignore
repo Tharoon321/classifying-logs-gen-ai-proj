@@ -1,0 +1,52 @@
+# ============================================
+#   .gitignore for Intelligent Log Classifier
+# ============================================
+
+# ---------- Environment & Secrets ----------
+# NEVER commit API keys or secrets to Git!
+.env
+.env.local
+.env.production
+
+# ---------- Virtual Environment ----------
+# The .venv folder contains installed packages (hundreds of MBs).
+# Other developers will recreate it with `pip install`.
+.venv/
+venv/
+env/
+
+# ---------- Python Cache ----------
+# Python auto-generates these folders for performance.
+# They are machine-specific and should not be shared.
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# ---------- IDE Settings ----------
+# These are specific to YOUR editor setup.
+# Other developers use different editors/settings.
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ---------- OS Files ----------
+# System-generated files that vary per computer.
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ---------- Jupyter Notebook ----------
+.ipynb_checkpoints/
+
+# ---------- Distribution / Build ----------
+dist/
+build/
+*.egg-info/
+*.egg
+
+# ---------- Output Files ----------
+# Generated output — can be recreated by running the classifier.
+resources/output.csv
