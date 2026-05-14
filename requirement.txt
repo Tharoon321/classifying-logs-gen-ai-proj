@@ -5,3 +5,4 @@ sentence-transformers==5.5.0
 joblib==1.5.3
 pandas==3.0.3
 scikit-learn==1.8.0
+uvicorn==0.30.1
